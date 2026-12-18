@@ -2,11 +2,7 @@
 
 ## term 2 projects
 
-### godhood
 
-![godhood](url)
-
-[Link for Source Code](url)
 
 ![DimensionalDecension]
 
